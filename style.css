@@ -1,0 +1,27 @@
+html,body{
+    height: 100%;
+    width: 100%;
+}
+button{
+    width: 52px;
+    padding: 20px;
+    margin: 0 3px;
+    
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 21px;
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+    
+}
+.row{
+    margin: 5px 0;
+}
+.container{
+    background-color: black;
+    width: 350px;
+    padding-top: 100px;
+    height: 500px;
+    border-radius: 20px;
+}

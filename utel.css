@@ -1,0 +1,27 @@
+.text-center{
+    text-align: center;
+}
+
+
+.mx-auto{
+    margin: auto;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.input input{
+  width: 300px;
+  height: 60px;
+  border-radius: 15px;
+  background-color: black;
+  border: 1px solid gray;
+  outline: none;
+  z-index: 2;
+  color: white;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
